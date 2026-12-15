@@ -15,5 +15,10 @@ static_sites:
     output_dir: /
     index_document: index.html
     catchall_document: index.html
-# Il dominio bizday.it si aggiunge in un secondo momento, dopo aver
-# verificato la app sull'URL *.ondigitalocean.app (cutover DNS separato).
+domains:
+  - domain: bizday.it
+    type: PRIMARY
+    zone: bizday.it
+  - domain: www.bizday.it
+    type: ALIAS
+    zone: bizday.it
